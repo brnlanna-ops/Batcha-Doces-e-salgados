@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://brnlanna-ops.github.io/Batcha-Doces-e-salgados/sitemap.xml
